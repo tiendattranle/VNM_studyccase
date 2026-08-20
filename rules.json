@@ -1,0 +1,22 @@
+[
+  {
+    "ruleId": "R1",
+    "field": "quantity",
+    "operator": "GT",
+    "value": 0,
+    "severity": "ERROR"
+  },
+  {
+    "ruleId": "R2",
+    "field": "channel",
+    "operator": "IN",
+    "value": ["BigC", "CoopMart", "Lazada"],
+    "severity": "ERROR"
+  },
+  {
+    "ruleId": "R3",
+    "field": "customerName",
+    "operator": "NOT_NULL",
+    "severity": "WARNING"
+  }
+]

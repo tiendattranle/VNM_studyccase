@@ -1,0 +1,16 @@
+[
+    {
+      "ruleId": "R1",
+      "field": "quantity",
+      "operator": "GT",
+      "value": 0,
+      "severity": "ERROR"
+    },
+    {
+      "ruleId": "R2",
+      "field": "note",
+      "operator": "NOT_NULL",
+      "value": null,
+      "severity": "WARNING"
+    }
+  ]

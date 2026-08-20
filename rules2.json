@@ -1,0 +1,9 @@
+[
+    {
+      "ruleId": "R1",
+      "field": "quantity",
+      "operator": "GT",
+      "value": 0,
+      "severity": "ERROR"
+    }
+  ]
