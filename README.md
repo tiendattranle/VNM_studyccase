@@ -19,12 +19,13 @@ A configurable rule engine implemented in Python.
 ├── main.py
 ├── data.json
 └── rules.json
+```
 ## How to Run
 
 Pass the data JSON file and rule JSON file as command-line arguments:
 
-python main.py <data-file-path> <rule-file-path>
+```python main.py <data-file-path> <rule-file-path>```
 
 Example:
 
-python main.py data.json rules.json
+```python main.py data.json rules.json```
